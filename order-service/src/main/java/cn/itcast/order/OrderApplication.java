@@ -2,6 +2,8 @@ package cn.itcast.order;
 
 import cn.itcast.feign.clients.UserClient;
 import cn.itcast.feign.config.DefaultFeignConfiguration;
+import com.netflix.loadbalancer.IRule;
+import com.netflix.loadbalancer.RandomRule;
 import org.mybatis.spring.annotation.MapperScan;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -28,8 +30,9 @@ public class OrderApplication {
         return new RestTemplate();
     }
 
-   /* @Bean
-    public IRule randomRule() {
-        return new RandomRule();
-    }*/
+//    全局更新均衡
+//   @Bean
+//    public IRule randomRule() {
+//        return new RandomRule();
+//    }
 }

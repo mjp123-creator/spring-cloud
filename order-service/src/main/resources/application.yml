@@ -9,6 +9,12 @@ spring:
     driver-class-name: com.mysql.jdbc.Driver
   application:
     name: orderservice
+
+## 负载均衡则(部分)
+userservce:
+  ribboon:
+    NFLoadBalancerRuleclassName: com.netflix.loadbalancer.RandomRule
+
 #  cloud:
 #    nacos:
 #      server-addr: nacos:8848 # nacos服务地址
