@@ -14,6 +14,10 @@ spring:
 #        cluster-name: HZ
   application:
     name: userservice
+  cloud:
+    nacos:
+      server-addr: localhost:8848
+#      服务地址
 mybatis:
   type-aliases-package: cn.itcast.user.pojo
   configuration:
@@ -23,9 +27,9 @@ logging:
     cn.itcast: debug
   pattern:
     dateformat: MM-dd HH:mm:ss:SSS
-eureka:
-  client:
-    service-url:  # eureka的地址信息
-      defaultZone: http://127.0.0.1:10086/eureka
+#eureka:
+#  client:
+#    service-url:  # eureka的地址信息
+#      defaultZone: http://127.0.0.1:10086/eureka
 pattern:
   name: 本地环境local
