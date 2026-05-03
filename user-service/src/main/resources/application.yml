@@ -12,13 +12,15 @@ spring:
       tables:
 #      discovery:
 #        cluster-name: HZ
-  application:
-    name: userservice
-  cloud:
-    nacos:
-      server-addr: localhost:8848
-      discovery:
-        cluster-name: LA
+
+#  application:
+#    name: userservice
+#  cloud:
+#    nacos:
+#      server-addr: localhost:8848
+#      discovery:
+#        cluster-name: LA
+
 #        设置佛山集群
 #      服务地址
 mybatis:
