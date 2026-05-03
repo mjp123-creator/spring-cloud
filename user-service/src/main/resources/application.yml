@@ -17,6 +17,9 @@ spring:
   cloud:
     nacos:
       server-addr: localhost:8848
+      discovery:
+        cluster-name: LA
+#        设置佛山集群
 #      服务地址
 mybatis:
   type-aliases-package: cn.itcast.user.pojo

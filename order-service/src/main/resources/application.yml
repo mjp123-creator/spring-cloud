@@ -12,11 +12,16 @@ spring:
   cloud:
     nacos:
       server-addr: localhost:8848
+      discovery:
+        cluster-name: CA
+        namespace: 8818e74b-fb5e-406d-a65c-3e1d41cc76bf #(dev环境)
+        ephemeral: false #非临时实例
 
 ## 负载均衡则(部分)
-#userservce:
-#  ribboon:
-#    NFLoadBalancerRuleclassName: com.netflix.loadbalancer.RandomRule
+#实现本机群优先
+userservice:
+  ribbon:
+    NFLoadBalancerRuleClassName: com.alibaba.cloud.nacos.ribbon.NacosRule
 
 #  cloud:
 #    nacos:
@@ -49,6 +54,8 @@ ribbon:
     enabled: true # 开启饥饿加载
     clients: # 指定饥饿加载的服务名称
       - userservice
+
+
 feign:
   httpclient:
     enabled: true # 支持HttpClient的开关
